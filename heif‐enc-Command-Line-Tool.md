@@ -98,7 +98,7 @@ HEIF image-sequences can hold timed metadata in two ways:
 
 #### Adding a Metadata Track
 
-A metadata track can be added by providing a data file to the option `--vmt-metadata-track FILE` that follows the syntax of a [WebVMT](https://www.w3.org/TR/webvmt/) file. WebVMT sync commands synchronise metadata packets with the media timeline and are compatible with any WebVMT-compliant system.
+A metadata track can be added by providing a data file to the option `--vmt-metadata FILE` that follows the syntax of a [WebVMT](https://www.w3.org/TR/webvmt/) file. WebVMT sync commands synchronise metadata packets with the media timeline and are compatible with any WebVMT-compliant system.
 
 ##### Adding text metadata packets
 
